@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Sarani Nature Retreat</string>
+    <string name="title_activity_main">Sarani Nature Retreat</string>
+    <string name="package_name">com.sarani.nature</string>
+    <string name="custom_url_scheme">com.sarani.nature</string>
+</resources>
